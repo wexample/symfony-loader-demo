@@ -6,7 +6,7 @@ git:
 global:
   name: symfony_loader_demo
   type: app
-  version: 6.1.35
+  version: 6.1.36
 wex:
   migration: 1
   version: 6.0.179
