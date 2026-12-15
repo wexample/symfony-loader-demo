@@ -1,6 +1,6 @@
 # symfony_loader_demo
 
-Version: 6.1.42
+Version: 6.1.43
 
 A dynamic rendering system for Symfony
 
