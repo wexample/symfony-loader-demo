@@ -3,7 +3,7 @@
   "description": "A dynamic rendering system for Symfony",
   "type": "library",
   "license": "MIT",
-  "version": "6.1.43",
+  "version": "6.1.44",
   "keywords": [
     "symfony-ux"
   ],
@@ -25,7 +25,7 @@
   ],
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-loader": ">=37.0.0",
+    "wexample/symfony-loader": ">=38.0.0",
     "wexample/symfony-design-system": ">=61.0.0"
   },
   "require-dev": {
