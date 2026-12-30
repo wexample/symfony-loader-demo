@@ -1,6 +1,6 @@
 # symfony_loader_demo
 
-Version: 7.0.2
+Version: 7.0.3
 
 A dynamic rendering system for Symfony
 
